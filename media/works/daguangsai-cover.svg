@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="全国大学生广告艺术大赛 全国优秀奖 2024 视觉设计与动态效果">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f3edf3"/><stop offset="1" stop-color="#e2d6e6"/></linearGradient><linearGradient id="tile" x2="1" y2="1"><stop stop-color="#fcfafc"/><stop offset="1" stop-color="#cfbdd5"/></linearGradient></defs>
+<rect width="1280" height="720" fill="url(#bg)"/>
+<g fill="none" stroke="#ab8db3" stroke-width="1" opacity=".38"><path d="M700 0v720M0 590h1280M0 110h1280"/><circle cx="1050" cy="353" r="255"/><circle cx="1050" cy="353" r="180"/><path d="M760 353h520M1050 50v606"/></g>
+<g transform="translate(806 177) rotate(-12 145 155)" fill="url(#tile)" stroke="#aa8ab3" stroke-width="1.2">
+<rect x="0" y="0" width="76" height="66" rx="10"/><rect x="90" y="0" width="76" height="66" rx="10"/><rect x="180" y="0" width="76" height="66" rx="10"/>
+<rect x="0" y="80" width="76" height="66" rx="10"/><rect x="90" y="80" width="76" height="66" rx="10"/><rect x="180" y="80" width="76" height="66" rx="10"/>
+<rect x="0" y="160" width="76" height="66" rx="10"/><rect x="90" y="160" width="76" height="66" rx="10"/><rect x="180" y="160" width="76" height="66" rx="10"/>
+<rect x="0" y="240" width="76" height="66" rx="10"/><rect x="90" y="240" width="76" height="66" rx="10"/><rect x="180" y="240" width="76" height="66" rx="10"/>
+<path d="M38 22v23l19-12zM128 102v23l19-12zM218 182v23l19-12zM38 262v23l19-12z" fill="#9b7caa" stroke="none"/>
+</g>
+<g fill="#604b69" font-family="Microsoft YaHei, PingFang SC, sans-serif"><text x="72" y="79" font-size="16" letter-spacing="4">LI CHEN / MOTION DESIGN</text><text x="72" y="256" font-size="25" letter-spacing="2">全国大学生广告艺术大赛</text><text x="65" y="350" font-family="SimSun, serif" font-size="76" letter-spacing="5">全国优秀奖</text><text x="72" y="415" font-size="20" letter-spacing="3">视觉设计 &amp; 动态效果</text><text x="72" y="533" font-family="Georgia, serif" font-size="38" font-style="italic">2024</text><text x="72" y="650" font-size="14" letter-spacing="2">12 个核心画面 / AE 动效 / 3 人团队</text><text x="1090" y="650" font-size="13" letter-spacing="2">00:31</text></g>
+</svg>

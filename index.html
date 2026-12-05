@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>李琛 · 动画 / 动效与 AIGC 视觉制作作品集</title>
+<meta name="description" content="李琛个人作品集与简历站：数字媒体艺术本科、2025 大广赛全国优秀奖、ACAA 认证剪辑师。收录 AIGC 品牌创意、AE 动态视觉、商业剪辑代表作及 63 套动画/MG/AIGC 实战参考管线。">
+<meta name="theme-color" content="#0f0f0e" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta property="og:title" content="李琛 · 动画 / 动效与 AIGC 视觉制作作品集">
+<meta property="og:description" content="个人 AIGC 创意短片、大广赛获奖动态视觉、商业视频交付，与 63 套可复刻动画/AIGC 实战参考库。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23111110'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%232B45FF'/%3E%3C/svg%3E">
+
+<script>
+  // 首帧前决定主题（默认高级深色）、动效档位和开幕状态，避免闪烁
+  (function (d) {
+    var r = d.documentElement, t = null, m = null, s = null
+    try { t = localStorage.getItem('lichen:theme'); m = localStorage.getItem('lichen:motion'); s = sessionStorage.getItem('lichen:intro') } catch (e) {}
+    if (t === 'light' || t === 'dark') r.setAttribute('data-theme', t)
+    else r.setAttribute('data-theme', 'dark')
+    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    if (m === 'lite' || (m === null && reduce)) r.classList.add('no-motion')
+    var h = (location.hash || '').replace(/^#\/?/, '').split('/')[0]
+    if (h === 'works' || h === 'reference' || h === 'about') r.setAttribute('data-branch', h)
+    r.classList.add('js')
+    if (!s && !r.classList.contains('no-motion') && !h) r.classList.add('intro')
+  })(document)
+</script>
+<style>html.intro .hub__title .rise>span{transform:translateY(108%)}html.intro .hub__sub,html.intro .readout,html.intro .band__head,html.intro .band__spec-box,html.intro .hub__ledger{opacity:0}html.intro .bands .rule,html.intro .bar__rule{transform:scaleX(0)}</style>
+  <script defer src="./assets/index-Dm7wP7AU.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="bar bar--top" id="bar-top">
+  <i class="bar__rule" id="rule-top"></i>
+  <div class="bar__l">
+    <a class="wordmark" href="#/" data-go="hub" aria-label="李琛作品集，回到总览">LI<b>CHEN</b></a>
+    <a class="bar__back" id="bar-back" href="#/" data-go="hub" hidden>↑ 总览</a>
+  </div>
+  <div class="bar__c locator" aria-live="polite"><i class="locator__dot" id="loc-dot"></i><span class="roll" id="loc"><span>00 HUB / 总览</span></span></div>
+  <div class="bar__r">
+    <nav class="switch" id="switch" aria-label="分支切换">
+      <a href="#/works" data-go="works">个人作品</a>
+      <a href="#/reference" data-go="reference">实战参考库</a>
+      <a href="#/about" data-go="about">履历与简历</a>
+      <i class="switch__bar" id="switch-bar"></i>
+    </nav>
+    <a class="kbd-btn kbd-btn--pdf" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener">简历 PDF ↗</a>
+    <button class="kbd-btn" type="button" data-palette>搜索 <kbd>⌘K</kbd></button>
+    <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="sheet">目录 (+)</button>
+  </div>
+  <i class="bar__progress" id="progress"></i>
+  <i class="bar__sweep" id="sweep"></i>
+</header>
+
+<nav class="sheet" id="sheet" aria-label="目录">
+  <a href="#/" data-go="hub"><b>00</b><span>总览</span><i class="arr">→</i></a>
+  <a href="#/works" data-go="works"><b>01</b><span>个人作品集</span><i class="arr">→</i></a>
+  <a href="#/reference" data-go="reference"><b>02</b><span>动画 / AIGC 实战参考库</span><i class="arr">→</i></a>
+  <a href="#/about" data-go="about"><b>03</b><span>履历 · 管线 · 简历</span><i class="arr">→</i></a>
+  <div class="sheet__row">
+    <a class="btn-line" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener">预览简历 PDF</a>
+    <button class="btn-line" type="button" data-contact>联系李琛</button>
+  </div>
+  <div class="sheet__row">
+    <button class="btn-line" type="button" data-palette>搜索全站</button>
+  </div>
+  <div class="sheet__segs">
+    <span class="seg" role="group" aria-label="动效档位">动效 <button type="button" data-motion="full">全</button><i>/</i><button type="button" data-motion="lite">简</button></span>
+    <span class="seg" role="group" aria-label="主题">主题 <button type="button" data-theme-set="dark">暗</button><i>/</i><button type="button" data-theme-set="light">明</button></span>
+  </div>
+</nav>
+
+<main id="main" tabindex="-1">
+
+<section class="view view--hub" data-view="hub" aria-label="总览">
+  <div class="hub__hero grid12">
+    <p class="hub__meta label"><span id="hub-meta">LI CHEN · 李琛 — 动画 / 动效 / AIGC 视觉制作 · PORTFOLIO 2026</span><span class="hub__clock" id="hub-clock">CN --:--</span></p>
+    <h1 class="hub__title display" id="hub-title"><span class="rise"><span>把画面，</span></span><span class="rise"><span>做成节奏。</span></span></h1>
+    <div class="hub__sub" id="hub-sub">
+      <p>我是<b>李琛</b>，数字媒体艺术本科（2026届）、<b>2025 大广赛全国优秀奖</b>与 <b>ACAA 认证剪辑师</b>。聚焦 <b>AIGC 视觉生成、AE 图形动画与商业影像全流程交付</b>。</p>
+      <div class="hub__cta">
+        <a class="btn-key" href="#/hub/sec-home-works" data-go="hub" data-anchor="sec-home-works">浏览个人作品 ↓</a>
+        <a class="btn-line" href="#/hub/sec-home-reference" data-go="hub" data-anchor="sec-home-reference">浏览 63 套参考案例 ↓</a>
+        <a class="btn-line" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener">查看 / 下载简历 PDF</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="readout" id="readout" aria-label="核心履历与作品读数"></div>
+
+  <div class="bands" id="bands">
+    <section class="band home-gallery" id="sec-home-works" aria-labelledby="home-works-title">
+      <header class="home-gallery__head">
+        <div><h2 class="band__title" id="home-works-title" data-vt="works">个人作品</h2><p>品牌 AIGC 短片、获奖动效与商业剪辑。</p></div>
+        <span class="label">7 组 · 12 条</span>
+      </header>
+      <div id="home-gallery-works"></div>
+    </section>
+    <section class="band home-gallery" id="sec-home-reference" aria-labelledby="home-reference-title">
+      <header class="home-gallery__head">
+        <div><h2 class="band__title" id="home-reference-title" data-vt="reference">动画与 AIGC 参考案例</h2><p>来自随原站交付的参考库，涵盖动画、MG、动漫 / 游戏 PV、三维与 AIGC。</p></div>
+        <span class="label">63 套</span>
+      </header>
+      <div id="home-gallery-reference"></div>
+    </section>
+    <div class="band" data-band="about">
+      <i class="rule"></i>
+      <a class="band__head" href="#/about" data-go="about">
+        <span class="band__no" data-vtno="about">03</span>
+        <span class="band__title" data-vt="about">履历 · 管线 · 简历</span>
+        <span class="band__en">Profile · BIO</span>
+        <span class="band__desc">真实履历时间线、软件与三维管线能力、AIGC + 人工精修工作流，以及通用版简历 PDF 在线预览下载。</span>
+        <span class="band__count"><span data-count="about">4 段经历</span> <i class="arr">→</i></span>
+      </a>
+      <div class="band__spec-box">
+        <div class="chainmini" id="chainmini"><ol>
+          <li><i></i><span>分镜脚本</span><em>先定钩子与节奏</em></li>
+          <li><i></i><span>AIGC 生成</span><em>可灵 / 即梦迭代</em></li>
+          <li><i></i><span>一致性控</span><em>角色画风统一</em></li>
+          <li><i></i><span>剪辑卡点</span><em>PR 搭叙事骨架</em></li>
+          <li><i></i><span>AE 包装</span><em>图形动效精修</em></li>
+          <li><i></i><span>达芬奇交付</span><em>统一影调多规格</em></li>
+        </ol><i class="chainmini__dot" id="chainmini-dot"></i></div>
+      </div>
+    </div>
+    <i class="rule rule--end"></i>
+  </div>
+
+  <div class="hub__ledger">
+    <p class="section-label label"><b>—</b><span>快速入口与代表节点</span><span>HIGHLIGHTS</span></p>
+    <ol class="ledger">
+      <li><a class="ledger__row" href="#/works/alibaba" data-open-work="alibaba"><span class="label">2026 · AI</span><span class="label">WRK</span><span class="ledger__t"><b>阿里巴巴 / 伊利 / 旺旺 · AIGC 品牌创意系列</b><span>独立主创全流程，「AI 生成 + 人工精修」将部分周期由 3–4 天缩至 1–2 天。</span></span><i class="arr">→</i></a></li>
+      <li><a class="ledger__row" href="#/works/daguangsai" data-open-work="daguangsai"><span class="label">2025 · AE</span><span class="label">WRK</span><span class="ledger__t"><b>全国大学生广告艺术大赛 · 全国优秀奖</b><span>视觉设计与动态效果主创，使用 After Effects 独立完成 12 个核心画面动效。</span></span><i class="arr">→</i></a></li>
+      <li><a class="ledger__row" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener"><span class="label">A4 · PDF</span><span class="label">BIO</span><span class="ledger__t"><b>李琛 · 动画与 AIGC 视觉制作通用版简历（可直接投递）</b><span>点击新窗口预览或下载高清打印级 PDF，100% 真实履历校正版。</span></span><i class="arr">↗</i></a></li>
+    </ol>
+  </div>
+</section>
+
+<section class="view" data-view="works" aria-label="个人作品集" hidden></section>
+<section class="view" data-view="reference" aria-label="动画与 AIGC 实战参考库" hidden></section>
+<section class="view" data-view="about" aria-label="履历与简历" hidden></section>
+
+</main>
+
+<footer class="bar bar--bottom" id="bar-bottom">
+  <i class="bar__rule" id="rule-bottom"></i>
+  <div class="bar__l"><span class="seg" role="group" aria-label="动效档位">动效 <button type="button" data-motion="full">全</button><i>/</i><button type="button" data-motion="lite">简</button></span></div>
+  <div class="bar__c label foot-c"><span class="roll" id="foot-c"><span>LI CHEN · PORTFOLIO 2026</span></span></div>
+  <div class="bar__r"><span class="seg" role="group" aria-label="主题">主题 <button type="button" data-theme-set="dark">暗</button><i>/</i><button type="button" data-theme-set="light">明</button></span><button class="label tlink" type="button" data-contact>联系李琛 →</button></div>
+</footer>
+
+<div class="player" id="player" role="dialog" aria-modal="true" aria-label="作品播放" hidden>
+  <div class="player__bg"></div>
+  <div class="player__top"><span class="label" id="player-loc">01 WRK / 作品</span><div class="player__nav"><button type="button" id="player-prev" aria-label="上一部">← 上一部</button><button type="button" id="player-next" aria-label="下一部">下一部 →</button><button class="player__x" type="button" id="player-x">关闭 ×</button></div></div>
+  <div class="player__scroll" id="player-scroll">
+    <div class="player__frame plate" id="player-frame">
+      <button class="player__play" type="button" id="player-play"><i class="disc">▶</i><span id="player-play-txt">播放</span></button>
+      <div class="player__ctl label" id="player-ctl"><button type="button" id="player-pp" aria-label="暂停">❚❚</button><span id="player-tc">00:00 / 00:00</span><span class="player__trk" id="player-trk"><i id="player-fill"></i></span><button type="button" id="player-fs" aria-label="全屏">⤢</button></div>
+      <p class="player__msg" id="player-msg" hidden></p>
+    </div>
+    <div class="player__clips" id="player-clips"></div>
+    <div class="player__info" id="player-info"></div>
+    <section class="mk" id="player-mk" aria-label="制作拆解"></section>
+  </div>
+</div>
+
+<div class="modal" id="contact" hidden>
+  <div class="modal__scrim" data-close></div>
+  <div class="contact" role="dialog" aria-modal="true" aria-labelledby="contact-t">
+    <div class="contact__head"><span class="label" id="contact-t">联系李琛 · CONTACT</span><button type="button" data-close>关闭 ×</button></div>
+    <div class="contact__body" id="contact-body"></div>
+  </div>
+</div>
+
+<div class="modal" id="palette" hidden>
+  <div class="modal__scrim" id="palette-scrim"></div>
+  <div class="palette__panel" id="palette-panel" role="dialog" aria-modal="true" aria-label="搜索">
+    <div class="palette__in"><span class="label muted">⌘K</span><input id="palette-input" type="text" placeholder="搜个人作品、63套动画参考、履历或简历……" autocomplete="off" spellcheck="false" aria-label="搜索全站" role="combobox" aria-expanded="true" aria-controls="palette-res"></div>
+    <div class="palette__res" id="palette-res" role="listbox"></div>
+    <div class="palette__foot label"><span>↑↓ 选择</span><span>↵ 打开</span><span>esc 关闭</span></div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
