@@ -23,13 +23,13 @@
     var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches
     if (m === 'lite' || (m === null && reduce)) r.classList.add('no-motion')
     var h = (location.hash || '').replace(/^#\/?/, '').split('/')[0]
-    if (h === 'works' || h === 'reference' || h === 'about') r.setAttribute('data-branch', h)
+    if (h === 'works' || h === 'about') r.setAttribute('data-branch', h)
     r.classList.add('js')
     if (!s && !r.classList.contains('no-motion') && !h) r.classList.add('intro')
   })(document)
 </script>
 <style>html.intro .hub__title .rise>span{transform:translateY(108%)}html.intro .hub__sub,html.intro .readout,html.intro .band__head,html.intro .band__spec-box,html.intro .hub__ledger{opacity:0}html.intro .bands .rule,html.intro .bar__rule{transform:scaleX(0)}</style>
-  <script defer src="./assets/index-Dm7wP7AU.js"></script>
+  <script defer src="./assets/index-ytDcfwRe.js"></script>
 </head>
 <body>
 <a class="skip" href="#main">跳到正文</a>
@@ -44,7 +44,6 @@
   <div class="bar__r">
     <nav class="switch" id="switch" aria-label="分支切换">
       <a href="#/works" data-go="works">个人作品</a>
-      <a href="#/reference" data-go="reference">实战参考库</a>
       <a href="#/about" data-go="about">履历与简历</a>
       <i class="switch__bar" id="switch-bar"></i>
     </nav>
@@ -59,7 +58,6 @@
 <nav class="sheet" id="sheet" aria-label="目录">
   <a href="#/" data-go="hub"><b>00</b><span>总览</span><i class="arr">→</i></a>
   <a href="#/works" data-go="works"><b>01</b><span>个人作品集</span><i class="arr">→</i></a>
-  <a href="#/reference" data-go="reference"><b>02</b><span>动画 / AIGC 实战参考库</span><i class="arr">→</i></a>
   <a href="#/about" data-go="about"><b>03</b><span>履历 · 管线 · 简历</span><i class="arr">→</i></a>
   <div class="sheet__row">
     <a class="btn-line" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener">预览简历 PDF</a>
@@ -83,8 +81,7 @@
     <div class="hub__sub" id="hub-sub">
       <p>我是<b>李琛</b>，数字媒体艺术本科（2026届）、<b>2025 大广赛全国优秀奖</b>与 <b>ACAA 认证剪辑师</b>。聚焦 <b>AIGC 视觉生成、AE 图形动画与商业影像全流程交付</b>。</p>
       <div class="hub__cta">
-        <a class="btn-key" href="#/hub/sec-home-works" data-go="hub" data-anchor="sec-home-works">浏览个人作品 ↓</a>
-        <a class="btn-line" href="#/hub/sec-home-reference" data-go="hub" data-anchor="sec-home-reference">浏览 63 套参考案例 ↓</a>
+        <a class="btn-key" href="#/hub/sec-home-works" data-go="hub" data-anchor="sec-home-works">查看个人作品集</a>
         <a class="btn-line" href="./assets/li-chen-resume.pdf" target="_blank" rel="noopener">查看 / 下载简历 PDF</a>
       </div>
     </div>
@@ -95,17 +92,10 @@
   <div class="bands" id="bands">
     <section class="band home-gallery" id="sec-home-works" aria-labelledby="home-works-title">
       <header class="home-gallery__head">
-        <div><h2 class="band__title" id="home-works-title" data-vt="works">个人作品</h2><p>品牌 AIGC 短片、获奖动效与商业剪辑。</p></div>
-        <span class="label">7 组 · 12 条</span>
+        <div><h2 class="band__title" id="home-works-title" data-vt="works">个人作品集</h2><p>个人项目与动画、MG、三维和 AIGC 参考案例，点击封面即可播放。</p></div>
+        <span class="label">7 组个人项目 · 63 套参考案例</span>
       </header>
       <div id="home-gallery-works"></div>
-    </section>
-    <section class="band home-gallery" id="sec-home-reference" aria-labelledby="home-reference-title">
-      <header class="home-gallery__head">
-        <div><h2 class="band__title" id="home-reference-title" data-vt="reference">动画与 AIGC 参考案例</h2><p>来自随原站交付的参考库，涵盖动画、MG、动漫 / 游戏 PV、三维与 AIGC。</p></div>
-        <span class="label">63 套</span>
-      </header>
-      <div id="home-gallery-reference"></div>
     </section>
     <div class="band" data-band="about">
       <i class="rule"></i>
@@ -141,7 +131,6 @@
 </section>
 
 <section class="view" data-view="works" aria-label="个人作品集" hidden></section>
-<section class="view" data-view="reference" aria-label="动画与 AIGC 实战参考库" hidden></section>
 <section class="view" data-view="about" aria-label="履历与简历" hidden></section>
 
 </main>
